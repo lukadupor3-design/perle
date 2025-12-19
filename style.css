@@ -1,0 +1,1027 @@
+﻿/* Logo im Header */
+.logo {
+    width: 100%;  /* Logo nimmt die volle Breite des Headers ein */
+    max-width: 400px;  /* Maximale Breite für das Logo */
+    height: auto;  /* Automatische Höhe, um das Seitenverhältnis beizubehalten */
+    display: block;
+    margin: 0 auto;  /* Zentriert das Logo */
+}
+
+
+/* Zweites Bild unter dem Hero-Bereich */
+.second-img {
+    width: 100%;  /* Bild nimmt die volle Breite des Containers ein */
+    height: auto;  /* Bildhöhe wird automatisch angepasst */
+    margin-top: 20px;  /* Abstand zum oberen Rand */
+    display: block;
+    border-radius: 8px;  /* Abgerundete Ecken für das Bild */
+}
+
+
+/* Hero-Bereich */
+.hero {
+    background-color: #b72b2b;  /* Beispiel für eine Hintergrundfarbe */
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+
+.hero p {
+    font-size: 1.5rem;
+    font-style: italic;
+}
+
+
+/* Specials Section */
+.specials {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+
+.specials h2 {
+    font-size: 2rem;
+    color: #b72b2b;
+}
+
+
+.specials p {
+    font-size: 1.2rem;
+    color: #333;
+}
+
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #f4f4f4;  /* Helles Grau als Hintergrundfarbe */
+    border-top: 2px solid #b72b2b;  /* Rote Linie oben im Footer */
+    font-size: 1rem;
+}
+
+
+/* Footer-Link */
+footer a {
+    color: #b72b2b;  /* Rote Farbe für Links */
+    text-decoration: none;  /* Entfernt die Unterstreichung */
+}
+
+
+footer a:hover {
+    text-decoration: underline;  /* Unterstreicht den Link, wenn man mit der Maus drüber fährt */
+}
+
+
+/* ================================================================
+   STIL-FILE FÜR DIE "ÜBER UNS" SEITE
+   ================================================================ */
+
+
+/* Allgemeine Schriftarten und Textstile */
+body {
+    font-family: 'Georgia', serif;  /* Klassische italienische Serifenschrift für den eleganten Look */
+    color: #333;  /* Dunkle Schriftfarbe für bessere Lesbarkeit */
+    background-color: #fff8f1;  /* Weiches Cremeweiß für den gesamten Hintergrund */
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* ================================================================
+   HEADER
+   ================================================================ */
+header {
+    background-color: #b72b2b;  /* Tiefes Rot, das an die italienische Flagge erinnert */
+    padding: 20px 0;
+    text-align: center;
+    color: white;
+}
+
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+
+header nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+
+header nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+
+header nav ul li a:hover {
+    color: #f1c40f;  /* Helles Gelb für Hover-Effekt */
+}
+
+
+/* ================================================================
+   HERO-BEREICH
+   ================================================================ */
+.hero {
+    background-color: #b72b2b;  /* Roter Hintergrund für den Hero-Bereich */
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+
+.hero p {
+    font-size: 1.5rem;
+    font-style: italic;
+}
+
+
+/* ================================================================
+   ÜBER UNS SEKTOR
+   ================================================================ */
+.about {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #f4d6a0;  /* Sanftes Beige, das zur italienischen Küche passt */
+}
+
+
+.about-text h2 {
+    font-size: 2rem;
+    color: #b72b2b;  /* Rote Akzentfarbe für Titel */
+    margin-bottom: 20px;
+}
+
+
+.about-text p {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+
+/* ================================================================
+   BILD DER INHABER
+   ================================================================ */
+.owners-image img {
+    width: 100%;
+    max-width: 600px;  /* Maximalbreite des Inhaber-Bildes */
+    height: auto;
+    display: block;
+    margin: 30px auto; /* Zentriert das Bild und gibt Abstand nach oben und unten */
+    border-radius: 10px; /* Abgerundete Ecken für das Bild */
+}
+
+
+/* ================================================================
+   FOOTER
+   ================================================================ */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f8f0e3;  /* Sanftes Cremeweiß */
+    border-top: 3px solid #b72b2b;  /* Rote Linie oben im Footer */
+    color: #333;
+    font-size: 1.1rem;
+}
+
+
+footer p {
+    margin: 10px 0;
+}
+
+
+footer a {
+    color: #b72b2b;  /* Rote Links */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+footer a:hover {
+    color: #9b1c1c;  /* Etwas dunkleres Rot bei Hover */
+    text-decoration: underline;
+}
+
+
+/* ================================================================
+   RESPONSIVES DESIGN (Mobile Anpassungen)
+   ================================================================ */
+@media screen and (max-width: 768px) {
+    header nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+
+    .hero p {
+        font-size: 1.2rem;
+    }
+
+
+    .about-text h2 {
+        font-size: 1.8rem;
+    }
+
+
+    .about-text p {
+        font-size: 1rem;
+    }
+
+
+    footer {
+        padding: 20px 10px;
+    }
+
+
+    footer p {
+        font-size: 1rem;
+    }
+
+
+    .owners-image img {
+        max-width: 100%;
+    }
+}
+
+
+/* ================================================================
+   STIL-FILE FÜR DIE "RESERVIERUNG" SEITE
+   ================================================================ */
+
+
+/* Allgemeine Schriftarten und Textstile */
+body {
+    font-family: 'Georgia', serif;  /* Klassische italienische Serifenschrift für den eleganten Look */
+    color: #333;  /* Dunkle Schriftfarbe für bessere Lesbarkeit */
+    background-color: #fff8f1;  /* Weiches Cremeweiß für den gesamten Hintergrund */
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* ================================================================
+   HEADER
+   ================================================================ */
+header {
+    background-color: #b72b2b;  /* Tiefes Rot, das an die italienische Flagge erinnert */
+    padding: 20px 0;
+    text-align: center;
+    color: white;
+}
+
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+
+header nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+
+header nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+
+header nav ul li a:hover {
+    color: #f1c40f;  /* Helles Gelb für Hover-Effekt */
+}
+
+
+/* ================================================================
+   HERO-BEREICH (Titel der Reservierungsseite)
+   ================================================================ */
+.hero {
+    background-color: #b72b2b;  /* Roter Hintergrund für den Hero-Bereich */
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+
+.hero p {
+    font-size: 1.5rem;
+    font-style: italic;
+}
+
+
+/* ================================================================
+   RESERVIERUNGSINFORMATIONEN
+   ================================================================ */
+.reservation-info {
+    padding: 30px 20px;
+    background-color: #f4d6a0;  /* Sanftes Beige für den Hintergrund */
+    text-align: center;
+}
+
+
+.reservation-info h2 {
+    font-size: 2rem;
+    color: #b72b2b;  /* Rote Farbe für die Überschrift */
+}
+
+
+.reservation-info p {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+
+.reservation-info strong {
+    color: #9b1c1c;  /* Dunkleres Rot für wichtige Hinweise */
+}
+
+
+/* ================================================================
+   RESERVIERUNGSFORMULAR
+   ================================================================ */
+.reservation-form {
+    padding: 40px 20px;
+    background-color: #fff;  /* Weißer Hintergrund für das Formular */
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);  /* Schattierung für den 3D-Effekt */
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+
+.reservation-form h3 {
+    font-size: 1.8rem;
+    color: #b72b2b;  /* Rote Überschrift */
+    margin-bottom: 20px;
+}
+
+
+.reservation-form label {
+    font-size: 1rem;
+    display: block;
+    margin: 10px 0 5px;
+}
+
+
+.reservation-form input,
+.reservation-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+
+.reservation-form button {
+    background-color: #b72b2b;  /* Rote Schaltfläche */
+    color: white;
+    font-size: 1.1rem;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.reservation-form button:hover {
+    background-color: #9b1c1c;  /* Dunkleres Rot bei Hover */
+}
+
+
+/* ================================================================
+   FOOTER
+   ================================================================ */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f8f0e3;  /* Sanftes Cremeweiß */
+    border-top: 3px solid #b72b2b;  /* Rote Linie oben im Footer */
+    color: #333;
+    font-size: 1.1rem;
+}
+
+
+footer p {
+    margin: 10px 0;
+}
+
+
+footer a {
+    color: #b72b2b;  /* Rote Links */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+footer a:hover {
+    color: #9b1c1c;  /* Etwas dunkleres Rot bei Hover */
+    text-decoration: underline;
+}
+
+
+/* ================================================================
+   RESPONSIVES DESIGN (Mobile Anpassungen)
+   ================================================================ */
+@media screen and (max-width: 768px) {
+    header nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+
+    .hero p {
+        font-size: 1.2rem;
+    }
+
+
+    .reservation-info h2 {
+        font-size: 1.8rem;
+    }
+
+
+    .reservation-info p {
+        font-size: 1rem;
+    }
+
+
+    .reservation-form {
+        padding: 20px;
+    }
+
+
+    .reservation-form h3 {
+        font-size: 1.6rem;
+    }
+
+
+    .reservation-form label {
+        font-size: 1rem;
+    }
+
+
+    footer {
+        padding: 20px 10px;
+    }
+
+
+    footer p {
+        font-size: 1rem;
+    }
+}
+
+
+/* Kontakt */
+.contact {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 20px;
+}
+
+
+.contact-info {
+    flex: 1;
+    max-width: 500px;
+}
+
+
+.contact-info h2 {
+    font-size: 2rem;
+    color: #b72b2b;
+    margin-bottom: 20px;
+}
+
+
+.contact-info p {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+
+.contact-form {
+    flex: 1;
+    max-width: 500px;
+    padding-left: 20px;
+}
+
+
+.contact-form h2 {
+    font-size: 2rem;
+    color: #b72b2b;
+    margin-bottom: 20px;
+}
+
+
+.contact-form label {
+    font-size: 1.1rem;
+    margin-top: 10px;
+    display: block;
+}
+
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #b72b2b;
+    color: white;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+
+.contact-form button:hover {
+    background-color: #9c1e1e;
+}
+
+
+#contact-message {
+    margin-top: 20px;
+    font-size: 1.1rem;
+    color: green;
+}
+
+
+.map {
+    margin-top: 30px;
+}
+
+
+.map iframe {
+    border-radius: 8px;
+}
+
+
+/* ================================================================
+   STIL-FILE FÜR DIE "SPEISEKARTE" SEITE MIT BILDERN UNTEREINANDER
+   ================================================================ */
+
+
+/* Allgemeine Schriftarten und Textstile */
+body {
+    font-family: 'Georgia', serif;
+    color: #333;
+    background-color: #fff8f1;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Header */
+header {
+    background-color: #b72b2b;
+    padding: 20px 0;
+    text-align: center;
+    color: white;
+}
+
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+
+header nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+
+header nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+
+header nav ul li a:hover {
+    color: #f1c40f;
+}
+
+
+/* ================================================================
+   SPEISEKARTE NAVIGATION HEADER
+   ================================================================ */
+.menu-navigation {
+    background-color: #f4d6a0;  /* Sanftes Beige */
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Leichter Schatten */
+}
+
+
+.menu-navigation nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+
+.menu-navigation nav ul li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+
+.menu-navigation nav ul li a {
+    text-decoration: none;
+    color: #b72b2b;  /* Rote Farbe für Links */
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+
+.menu-navigation nav ul li a:hover {
+    color: #f1c40f;  /* Gelber Hover-Effekt */
+}
+
+
+/* ================================================================
+   SPEISEKARTE - SEITENLAYOUT
+   ================================================================ */
+.menu {
+    margin-top: 20px;
+    text-align: center;
+}
+
+
+/* Abschnittsüberschriften */
+h2 {
+    font-size: 2.5rem;
+    color: #b72b2b;
+    margin-bottom: 20px;
+}
+
+
+/* Vertikale Bildgalerie mit horizontaler Scrollansicht */
+.menu-images {
+    display: flex;
+    flex-direction: column;  /* Bilder untereinander anordnen */
+    overflow-y: auto;        /* Vertikales Scrollen erlauben */
+    overflow-x: hidden;      /* Verhindert horizontales Scrollen */
+    gap: 20px;
+    max-height: 600px;       /* Maximale Höhe für den Scrollbereich */
+    padding: 20px 0;
+    scrollbar-width: thin;   /* Für Firefox */
+    -ms-overflow-style: none; /* Für Internet Explorer */
+}
+
+
+/* Scrollbar für die vertikale Ansicht */
+.menu-images::-webkit-scrollbar {
+    width: 8px;  /* Breite der vertikalen Scrollbar */
+}
+
+
+.menu-images::-webkit-scrollbar-thumb {
+    background-color: #b72b2b;
+    border-radius: 4px;
+}
+
+
+/* Bilder */
+.menu-image {
+    width: 100%;   /* Bilder nehmen 100% der Breite des Containers ein */
+    max-width: 210px; /* Begrenze die Breite auf eine DIN A4-Größe */
+    height: auto;
+    object-fit: cover;  /* Stellt sicher, dass das Bild korrekt skaliert wird */
+    border-radius: 8px;
+}
+
+
+/* ================================================================
+   FOOTER
+   ================================================================ */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f8f0e3;
+    border-top: 3px solid #b72b2b;
+    color: #333;
+    font-size: 1.1rem;
+}
+
+
+footer p {
+    margin: 10px 0;
+}
+
+
+footer a {
+    color: #b72b2b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+footer a:hover {
+    color: #9b1c1c;
+    text-decoration: underline;
+}
+
+
+/* ================================================================
+   MOBILE ANPASSUNGEN
+   ================================================================ */
+@media screen and (max-width: 768px) {
+    .menu-images {
+        max-height: 400px;  /* Reduzierte Höhe auf mobilen Geräten */
+    }
+
+
+    .menu-image {
+        max-width: 180px;  /* Bilder auf kleineren Bildschirmen schmaler machen */
+    }
+}
+
+
+/* ================================================================
+   GALERIE STIL
+   ================================================================ */
+
+
+body {
+    font-family: 'Georgia', serif;
+    color: #333;
+    background-color: #fff8f1;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Header */
+header {
+    background-color: #b72b2b;
+    padding: 20px 0;
+    text-align: center;
+    color: white;
+}
+
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+
+header nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+
+header nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+
+header nav ul li a:hover {
+    color: #f1c40f;
+}
+
+
+/* ================================================================
+   GALERIE STIL
+   ================================================================ */
+.gallery {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+
+.gallery h2 {
+    font-size: 2.5rem;
+    color: #b72b2b;
+    margin-bottom: 20px;
+}
+
+
+/* GRID-LAYOUT FÜR DIE GALERIE */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); /* Flexibles Grid mit mindestens 300px pro Spalte */
+    gap: 20px;
+    padding: 20px;
+}
+
+
+.gallery-item {
+    display: block;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+
+/* Hover-Effekte */
+.gallery-item:hover {
+    transform: scale(1.05); /* Bild zoomt leicht */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+
+.gallery-item img:hover {
+    transform: scale(1.1); /* Vergrößert das Bild bei Hover */
+}
+
+
+/* ================================================================
+   FOOTER
+   ================================================================ */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f8f0e3;
+    border-top: 3px solid #b72b2b;
+    color: #333;
+    font-size: 1.1rem;
+}
+
+
+footer p {
+    margin: 10px 0;
+}
+
+
+footer a {
+    color: #b72b2b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+footer a:hover {
+    color: #9b1c1c;
+    text-decoration: underline;
+}
+
+
+/* ================================================================
+   MOBILE ANPASSUNGEN
+   ================================================================ */
+@media screen and (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Kleinere Spalten auf mobilen Geräten */
+    }
+}
+
+
+/* Kontakt */
+.contact {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 20px;
+}
+
+
+.contact-info {
+    flex: 1;
+    max-width: 500px;
+}
+
+
+.contact-info h2 {
+    font-size: 2rem;
+    color: #b72b2b;
+    margin-bottom: 20px;
+}
+
+
+.contact-info p {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+
+.contact-form {
+    flex: 1;
+    max-width: 500px;
+    padding-left: 20px;
+}
+
+
+.contact-form h2 {
+    font-size: 2rem;
+    color: #b72b2b;
+    margin-bottom: 20px;
+}
+
+
+.contact-form label {
+    font-size: 1.1rem;
+    margin-top: 10px;
+    display: block;
+}
+
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #b72b2b;
+    color: white;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+
+.contact-form button:hover {
+    background-color: #9c1e1e;
+}
+
+
+#contact-message {
+    margin-top: 20px;
+    font-size: 1.1rem;
+    color: green;
+}
+
+
+.map {
+    margin-top: 30px;
+}
+
+
+.map iframe {
+    border-radius: 8px;
+}
